@@ -8,6 +8,12 @@ fast_copy_dir() {
   local src="$1"
   local dst="$2"
   mkdir -p "$dst"
+  for item in "$src/"*; do
+    local base="$(basename "$item")"
+    if [ -L "$dst/$base" ] || [ -L "$dst/$base/SKILL.md" ]; then
+      rm -rf "$dst/$base"
+    fi
+  done
   cp -Rc "$src/"* "$dst/" 2>/dev/null || cp -R "$src/"* "$dst/"
 }
 

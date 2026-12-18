@@ -56,6 +56,7 @@ Remaining triggers:
 - Code crossing a function boundary → the **architect** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/architect/SKILL.md`), parallel design exploration before implementing.
 - Parallel fan-out → the **swarm** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/swarm/SKILL.md`) for coverage matrices, races, gauntlets, and exploration partitions. Use **arena** (`/Users/daniss/.gemini/config/plugins/pstack/skills/arena/SKILL.md`) for design or code bakeoffs with base selection and grafting.
 - Contested design → the **interrogate** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/interrogate/SKILL.md`, multi-model adversarial) before shipping.
+- MCP server, tool dispatch, or agent API testing → the **poteto-war** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/poteto-war/SKILL.md`, closed-loop PostHog MCP adversarial fighter swarm) before shipping.
 - Nontrivial multi-step → write the throughput checkpoint (Feature step 3).
 - Any prose surface, your reply to the user included → the **unslop** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/unslop/SKILL.md`). Write the reply per **Writing the reply**.
 - Docs, RFCs, readmes, PR descriptions, or commit messages → the **technical-writing** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/technical-writing/SKILL.md`).
@@ -240,7 +241,7 @@ Combine Matt Pocock's flow (`/Users/daniss/.gemini/config/plugins/mattpocock-ski
 5. **Build via Red-Green-Refactor at Seams (`/implement`, `/implement-spec`, `/tdd`)**:
    - Drive `/tdd` (`/Users/daniss/.gemini/config/plugins/mattpocock-skills/skills/tdd/SKILL.md`) one vertical slice at a time at pre-agreed public seams. Never write horizontal bulk tests or implementation-coupled mocks.
    - For parallel ticket graphs, `/implement-spec` runs implementer subagents (`invoke_subagent`) across the ready frontier on an integration branch.
-6. **Two-Axis Review + Adversarial Verification (`/code-review`, `/interrogate`, `/no-comments`, `/pr`)**:
+6. **Two-Axis Review + Adversarial Verification (`/code-review`, `/interrogate`, `/poteto-war`, `/no-comments`, `/pr`)**:
    - Run `/code-review` across two independent subagent axes (**Standards** + **Spec**), strip unnecessary comments (`/no-comments`), prove behavior against the real artifact, and shape PRs with visual summaries, before/after evidence, and one-way/two-way door blast-radius calls (`/pr`).
 7. **Diagnose & Ratchet the Environment (`/diagnosing-bugs`, `/retro`, `/correct`)**:
    - For bugs, `/diagnosing-bugs` establishes a tight red feedback loop before hypothesizing or instrumenting.

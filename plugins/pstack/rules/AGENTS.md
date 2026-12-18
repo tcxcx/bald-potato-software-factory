@@ -56,6 +56,7 @@ Remaining triggers:
 - Code crossing a function boundary → the **architect** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/architect/SKILL.md`), parallel design exploration before implementing.
 - Parallel fan-out → the **swarm** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/swarm/SKILL.md`) for coverage matrices, races, gauntlets, and exploration partitions. Use **arena** (`/Users/daniss/.gemini/config/plugins/pstack/skills/arena/SKILL.md`) for design or code bakeoffs with base selection and grafting.
 - Contested design → the **interrogate** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/interrogate/SKILL.md`, multi-model adversarial) before shipping.
+- MCP server, tool dispatch, or agent API testing → the **poteto-war** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/poteto-war/SKILL.md`, closed-loop PostHog MCP adversarial fighter swarm) before shipping.
 - Nontrivial multi-step → write the throughput checkpoint (Feature step 3).
 - Any prose surface, your reply to the user included → the **unslop** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/unslop/SKILL.md`). Write the reply per **Writing the reply**.
 - Docs, RFCs, readmes, PR descriptions, or commit messages → the **technical-writing** skill (`/Users/daniss/.gemini/config/plugins/pstack/skills/technical-writing/SKILL.md`).
