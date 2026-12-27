@@ -139,6 +139,7 @@ to keep [`/poteto-mode`](./skills/poteto-mode/SKILL.md) on across turns, pick it
 | [`/swarm`](./skills/swarm/SKILL.md) | you want N parallel workers across different slices or races, then one aggregated report. |
 | [`/interrogate`](./skills/interrogate/SKILL.md) | you have a diff and want different models to try to break it, keeping only findings a run proves. |
 | [`/poteto-war`](./skills/poteto-war/SKILL.md) | you want closed-loop adversarial swarm testing of a local MCP server and optional live bot channels with PostHog ClickHouse telemetry forensics. |
+| [`/poteto-evals`](./skills/poteto-evals/SKILL.md) | you want AI evals and traces you can trust, with rubrics people agree on, judges checked against human labels, and PostHog doing the capture and scoring. |
 | [`/automate-me`](./skills/automate-me/SKILL.md) | you want your own `-mode` skill, drafted from how you've actually worked. |
 | [`/make-bot-ui`](./skills/make-bot-ui/SKILL.md) | you want a page or dashboard whose buttons wake a Grok Bot over a webhook, including the sender-key handoff and Tailscale. |
 | [`/setup-pstack`](./skills/setup-pstack/SKILL.md) | you want to pick which models pstack uses per role. detects your models and writes a config rule. |
@@ -200,6 +201,7 @@ swarm:             /swarm check every package under packages/ against its check.
                    package. one report.
 interrogate:       /interrogate review this pr.
 poteto-war:        /poteto-war assault local mcp server and verify clickhouse telemetry delta.
+poteto-evals:      /poteto-evals our support bot invents policies. find how often and prove the fix.
 tdd:               /tdd implement
 unslop:            can we unslop and tighten the new changes?
 reflect:           /reflect that took too long. capture what we learned so the next run doesn't
